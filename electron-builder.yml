@@ -1,0 +1,22 @@
+appId: com.pomodoro.app
+productName: 番茄钟
+copyright: Copyright © 2024
+
+directories:
+  output: release
+  buildResources: assets
+
+files:
+  - dist/**/*
+
+mac:
+  category: public.app-category.productivity
+  target:
+    - target: dmg
+      arch: [x64, arm64]
+
+win:
+  target: nsis
+
+linux:
+  target: AppImage
